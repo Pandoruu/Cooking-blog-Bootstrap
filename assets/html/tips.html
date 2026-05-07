@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="vi">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mẹo bếp - Bếp Nhà</title>
+
+    <!-- Bootstrap CSS (CDN) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS riêng -->
+    <link rel="stylesheet" href="../css/style.css" />
+</head>
+
+<body>
+    <!-- Bootstrap Navbar + Collapse -->
+    <header class="border-bottom bg-white sticky-top">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand fw-semibold" href="index.html">Bếp Nhà</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                    aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="mainNav">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Trang chủ</a></li>
+                        <li class="nav-item"><a class="nav-link" href="recipes.html">Công thức</a></li>
+                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="tips.html">Mẹo bếp</a></li>
+                        <li class="nav-item"><a class="nav-link" href="posts.html">Bài viết</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Liên hệ</a></li>
+                    </ul>
+                    <form class="d-flex" role="search">
+                        <input class="form-control me-2" type="search" placeholder="Tìm mẹo" aria-label="Search">
+                        <button class="btn btn-outline-primary" type="submit">Tìm</button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-hero hero-tips py-5">
+            <div class="container">
+                <div class="row align-items-center g-4">
+                    <div class="col-lg-7">
+                        <h1 class="display-6 fw-semibold">Mẹo bếp tiện lợi mỗi ngày</h1>
+                        <p class="text-secondary">Tối ưu thời gian nấu ăn, giữ bếp gọn gàng và món ăn ngon hơn.</p>
+                    </div>
+                    <div class="col-lg-5">
+                        <img class="img-fluid rounded-4 shadow-sm" src="../images/hero.jpg"
+                            alt="Hinh anh dung cu bep" />
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-4 section-soft">
+            <div class="container">
+                <!-- Bootstrap Breadcrumb -->
+                <nav aria-label="breadcrumb">
+                    <ol class="breadcrumb mb-0">
+                        <li class="breadcrumb-item"><a href="index.html">Trang chủ</a></li>
+                        <li class="breadcrumb-item active" aria-current="page">Mẹo bếp</li>
+                    </ol>
+                </nav>
+            </div>
+        </section>
+
+        <section class="py-5">
+            <div class="container">
+                <div class="row g-4">
+                    <div class="col-lg-7">
+                        <h2 class="h4 mb-3">Câu hỏi thường gặp</h2>
+                        <!-- Bootstrap Accordion -->
+                        <div class="accordion" id="tipsAccordion">
+                            <div class="accordion-item">
+                                <h3 class="accordion-header" id="tipOne">
+                                    <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#tipOneBody" aria-expanded="true" aria-controls="tipOneBody">
+                                        Làm sao để khử mùi tanh của cá?
+                                    </button>
+                                </h3>
+                                <div id="tipOneBody" class="accordion-collapse collapse show"
+                                    aria-labelledby="tipOne" data-bs-parent="#tipsAccordion">
+                                    <div class="accordion-body">
+                                        Ngâm cá với gừng, sả và một chút rượu trắng trong 5 phút trước khi chế biến.
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h3 class="accordion-header" id="tipTwo">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#tipTwoBody" aria-expanded="false" aria-controls="tipTwoBody">
+                                        Giữ rau xanh lâu hơn như thế nào?
+                                    </button>
+                                </h3>
+                                <div id="tipTwoBody" class="accordion-collapse collapse" aria-labelledby="tipTwo"
+                                    data-bs-parent="#tipsAccordion">
+                                    <div class="accordion-body">
+                                        Bọc rau trong khăn giấy khô, cho vào hộp kín và để ngăn mát.
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h3 class="accordion-header" id="tipThree">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#tipThreeBody" aria-expanded="false" aria-controls="tipThreeBody">
+                                        Làm nước dùng trong và thơm?
+                                    </button>
+                                </h3>
+                                <div id="tipThreeBody" class="accordion-collapse collapse" aria-labelledby="tipThree"
+                                    data-bs-parent="#tipsAccordion">
+                                    <div class="accordion-body">
+                                        Luộc sơ xương và vớt bọt thường xuyên, ninh nhỏ lửa để nước dùng trong.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-5">
+                        <h2 class="h4 mb-3">Dụng cụ nên có</h2>
+                        <!-- Bootstrap List Group + Badges -->
+                        <div class="list-group shadow-sm">
+                            <div class="list-group-item d-flex justify-content-between align-items-center">
+                                Dao đầu bếp đa năng
+                                <span class="badge text-bg-light">Bắt buộc</span>
+                            </div>
+                            <div class="list-group-item d-flex justify-content-between align-items-center">
+                                Chảo chống dính
+                                <span class="badge text-bg-light">Hằng ngày</span>
+                            </div>
+                            <div class="list-group-item d-flex justify-content-between align-items-center">
+                                Nồi áp suất
+                                <span class="badge text-bg-light">Tiết kiệm thời gian</span>
+                            </div>
+                            <div class="list-group-item d-flex justify-content-between align-items-center">
+                                Hộp đựng thực phẩm
+                                <span class="badge text-bg-light">Bảo quản</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5 section-accent">
+            <div class="container">
+                <!-- Bootstrap Grid + Cards -->
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="card border-0 shadow-sm h-100">
+                            <div class="card-body">
+                                <h3 class="h6">Sơ chế nhanh</h3>
+                                <p class="text-secondary small mb-0">Chuẩn bị sẵn nguyên liệu theo từng nhóm món.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card border-0 shadow-sm h-100">
+                            <div class="card-body">
+                                <h3 class="h6">Ghi chú công thức</h3>
+                                <p class="text-secondary small mb-0">Lưu lại tỷ lệ gia vị phù hợp khẩu vị gia đình.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card border-0 shadow-sm h-100">
+                            <div class="card-body">
+                                <h3 class="h6">Dọn bếp nhanh</h3>
+                                <p class="text-secondary small mb-0">Dọn dẹp từng bước trong lúc nấu để bếp gọn.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="border-top py-4">
+        <div class="container">
+            <div class="row g-3 align-items-center">
+                <div class="col-md-6">
+                    <h3 class="h6 mb-1">Bếp Nhà</h3>
+                    <p class="text-secondary small mb-0">Chia sẻ công thức nấu ăn đơn giản cho mọi nhà.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p class="text-secondary small mb-0">© <span id="current-year">2026</span> Bếp Nhà</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS (CDN) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- JS riêng -->
+    <script src="../js/main.js"></script>
+</body>
+
+</html>
+

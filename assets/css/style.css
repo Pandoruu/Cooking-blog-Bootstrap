@@ -1,0 +1,109 @@
+:root {
+    --brand-primary: #ff6b35;
+    --brand-secondary: #2ec4b6;
+    --brand-dark: #1f2933;
+    --brand-soft: #fff7f0;
+    --brand-accent: #f3f7ff;
+}
+
+body {
+    background-color: #fdfdfd;
+    color: var(--brand-dark);
+}
+
+a {
+    color: var(--brand-primary);
+}
+
+a:hover {
+    color: #e85d28;
+}
+
+.navbar-brand {
+    letter-spacing: 0.2px;
+}
+
+.nav-link.active {
+    color: var(--brand-primary) !important;
+    font-weight: 600;
+}
+
+.page-hero {
+    background: linear-gradient(120deg, rgba(255, 107, 53, 0.12), rgba(46, 196, 182, 0.12));
+}
+
+.hero-home {
+    background: linear-gradient(120deg, rgba(255, 107, 53, 0.16), rgba(255, 230, 210, 0.5));
+}
+
+.hero-recipes {
+    background: linear-gradient(120deg, rgba(46, 196, 182, 0.16), rgba(230, 247, 245, 0.6));
+}
+
+.hero-tips {
+    background: linear-gradient(120deg, rgba(255, 214, 102, 0.16), rgba(255, 244, 214, 0.6));
+}
+
+.hero-posts {
+    background: linear-gradient(120deg, rgba(92, 124, 250, 0.16), rgba(233, 240, 255, 0.6));
+}
+
+.hero-contact {
+    background: linear-gradient(120deg, rgba(255, 145, 124, 0.16), rgba(255, 235, 230, 0.6));
+}
+
+.section-soft {
+    background-color: var(--brand-soft);
+}
+
+.section-accent {
+    background-color: var(--brand-accent);
+}
+
+.card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0.75rem 1.75rem rgba(31, 41, 51, 0.12);
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+.stat-card {
+    border: 1px solid rgba(31, 41, 51, 0.08);
+}
+
+.list-group-item-action:hover {
+    background-color: #f8f9fa;
+}
+
+.btn-primary {
+    background-color: var(--brand-primary);
+    border-color: var(--brand-primary);
+}
+
+.btn-primary:hover {
+    background-color: #e85d28;
+    border-color: #e85d28;
+}
+
+.btn-outline-primary {
+    color: var(--brand-primary);
+    border-color: var(--brand-primary);
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--brand-primary);
+    border-color: var(--brand-primary);
+}
+
+@media (min-width: 992px) {
+    .navbar .form-control {
+        width: 220px;
+    }
+}

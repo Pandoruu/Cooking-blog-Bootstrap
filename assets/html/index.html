@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="vi">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bếp Nhà - Blog công thức nấu ăn</title>
+
+    <!-- Bootstrap CSS (CDN) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS riêng -->
+    <link rel="stylesheet" href="../css/style.css" />
+</head>
+
+<body>
+    <!-- Bootstrap Navbar + Collapse -->
+    <header class="border-bottom bg-white sticky-top">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand fw-semibold" href="index.html">Bếp Nhà</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                    aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="mainNav">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Trang chủ</a></li>
+                        <li class="nav-item"><a class="nav-link" href="recipes.html">Công thức</a></li>
+                        <li class="nav-item"><a class="nav-link" href="tips.html">Mẹo bếp</a></li>
+                        <li class="nav-item"><a class="nav-link" href="posts.html">Bài viết</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Liên hệ</a></li>
+                    </ul>
+                    <form class="d-flex" role="search">
+                        <input class="form-control me-2" type="search" placeholder="Tìm công thức" aria-label="Search">
+                        <button class="btn btn-outline-primary" type="submit">Tìm</button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-hero hero-home py-5">
+            <div class="container">
+                <div class="row align-items-center g-4">
+                    <div class="col-lg-6">
+                        <span class="badge text-bg-warning mb-3">Chia sẻ mỗi ngày</span>
+                        <h1 class="display-5 fw-semibold mb-3">Bếp Nhà - Blog công thức nấu ăn đơn giản</h1>
+                        <p class="text-secondary mb-4">Khám phá công thức ngon, nhanh, dễ làm và các mẹo bếp giúp bữa ăn
+                            gia đình luôn tròn vị.</p>
+                        <div class="d-flex gap-2">
+                            <a class="btn btn-primary" href="recipes.html">Xem công thức</a>
+                            <a class="btn btn-outline-secondary" href="posts.html">Đọc bài viết</a>
+                        </div>
+                    </div>
+                    <!-- Bootstrap Carousel -->
+                    <div class="col-lg-6">
+                        <div id="heroCarousel" class="carousel slide shadow-sm rounded-4 overflow-hidden" data-bs-ride="carousel">
+                            <div class="carousel-indicators">
+                                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"
+                                    aria-current="true" aria-label="Slide 1"></button>
+                                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"
+                                    aria-label="Slide 2"></button>
+                                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"
+                                    aria-label="Slide 3"></button>
+                            </div>
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <img class="d-block w-100" src="../images/hero.jpg"
+                                        alt="Goc bep am cung" />
+                                </div>
+                                <div class="carousel-item">
+                                    <img class="d-block w-100" src="../images/recipe-1.jpg"
+                                        alt="Mon an tu nau" />
+                                </div>
+                                <div class="carousel-item">
+                                    <img class="d-block w-100" src="../images/recipe-2.jpg"
+                                        alt="Mon nuong hap dan" />
+                                </div>
+                            </div>
+                            <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Previous</span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+                                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Next</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-4 section-soft">
+            <div class="container">
+                <!-- Bootstrap Grid + Cards -->
+                <div class="row g-3 text-center">
+                    <div class="col-6 col-lg-3">
+                        <div class="stat-card p-3 bg-white rounded-3 shadow-sm">
+                            <div class="fw-semibold">120+</div>
+                            <p class="text-secondary small mb-0">Công thức dễ làm</p>
+                        </div>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <div class="stat-card p-3 bg-white rounded-3 shadow-sm">
+                            <div class="fw-semibold">40+</div>
+                            <p class="text-secondary small mb-0">Mẹo bếp hữu ích</p>
+                        </div>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <div class="stat-card p-3 bg-white rounded-3 shadow-sm">
+                            <div class="fw-semibold">20 phút</div>
+                            <p class="text-secondary small mb-0">Thời gian nấu trung bình</p>
+                        </div>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <div class="stat-card p-3 bg-white rounded-3 shadow-sm">
+                            <div class="fw-semibold">100%</div>
+                            <p class="text-secondary small mb-0">Công thức kiểm thử</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5">
+            <div class="container">
+                <div class="d-flex justify-content-between align-items-center mb-4">
+                    <h2 class="h4 mb-0">Công thức nổi bật</h2>
+                    <a class="text-decoration-none" href="recipes.html">Xem tất cả</a>
+                </div>
+                <!-- Bootstrap Grid + Cards -->
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="card h-100 border-0 shadow-sm">
+                            <img src="../images/recipe-1.jpg" class="card-img-top" alt="Mon canh rau cu" />
+                            <div class="card-body">
+                                <h3 class="h6">Canh rau củ thanh mát</h3>
+                                <p class="text-secondary small mb-3">15 phút · 2 khẩu phần · Dễ</p>
+                                <a href="recipes.html" class="stretched-link text-decoration-none">Xem công thức</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100 border-0 shadow-sm">
+                            <img src="../images/recipe-2.jpg" class="card-img-top" alt="Mon ga nuong" />
+                            <div class="card-body">
+                                <h3 class="h6">Gà nướng mật ong</h3>
+                                <p class="text-secondary small mb-3">45 phút · 4 khẩu phần · Trung bình</p>
+                                <a href="recipes.html" class="stretched-link text-decoration-none">Xem công thức</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100 border-0 shadow-sm">
+                            <img src="../images/recipe-3.jpg" class="card-img-top" alt="Mon salad" />
+                            <div class="card-body">
+                                <h3 class="h6">Salad ức gà</h3>
+                                <p class="text-secondary small mb-3">20 phút · 1 khẩu phần · Dễ</p>
+                                <a href="recipes.html" class="stretched-link text-decoration-none">Xem công thức</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5 section-accent">
+            <div class="container">
+                <div class="row g-4">
+                    <div class="col-lg-7">
+                        <h2 class="h4 mb-3">Bài viết & mẹo mới</h2>
+                        <!-- Bootstrap List Group -->
+                        <div class="list-group shadow-sm">
+                            <a class="list-group-item list-group-item-action" href="posts.html">
+                                <div class="d-flex w-100 justify-content-between">
+                                    <h3 class="h6 mb-1">Cách chọn rau sạch khi đi chợ</h3>
+                                    <small class="text-secondary">05/05/2026</small>
+                                </div>
+                                <p class="mb-1 text-secondary">3 mẹo nhỏ giúp nhận biết rau sạch và tươi.</p>
+                            </a>
+                            <a class="list-group-item list-group-item-action" href="posts.html">
+                                <div class="d-flex w-100 justify-content-between">
+                                    <h3 class="h6 mb-1">Bí quyết nấu cơm dẻo thơm</h3>
+                                    <small class="text-secondary">03/05/2026</small>
+                                </div>
+                                <p class="mb-1 text-secondary">Tỉ lệ nước và gạo chuẩn cho mọi loại nồi.</p>
+                            </a>
+                            <a class="list-group-item list-group-item-action" href="posts.html">
+                                <div class="d-flex w-100 justify-content-between">
+                                    <h3 class="h6 mb-1">5 món ăn tối nhanh cho người bận rộn</h3>
+                                    <small class="text-secondary">30/04/2026</small>
+                                </div>
+                                <p class="mb-1 text-secondary">Thời gian nấu dưới 30 phút, ít nguyên liệu.</p>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-lg-5">
+                        <!-- Bootstrap Card + Badges -->
+                        <div class="card border-0 shadow-sm h-100">
+                            <div class="card-body">
+                                <h3 class="h5">Danh mục nổi bật</h3>
+                                <p class="text-secondary">Chọn nhanh theo sở thích của bạn.</p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span class="badge rounded-pill text-bg-light">Nhanh</span>
+                                    <span class="badge rounded-pill text-bg-light">Ít dầu</span>
+                                    <span class="badge rounded-pill text-bg-light">Chay</span>
+                                    <span class="badge rounded-pill text-bg-light">Gia đình</span>
+                                    <span class="badge rounded-pill text-bg-light">Tiệc nhẹ</span>
+                                </div>
+                                <a class="btn btn-outline-primary mt-4" href="recipes.html">Khám phá công thức</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="border-top py-4">
+        <div class="container">
+            <div class="row g-3 align-items-center">
+                <div class="col-md-6">
+                    <h3 class="h6 mb-1">Bếp Nhà</h3>
+                    <p class="text-secondary small mb-0">Chia sẻ công thức nấu ăn đơn giản cho mọi nhà.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p class="text-secondary small mb-0">© <span id="current-year">2026</span> Bếp Nhà</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS (CDN) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- JS riêng -->
+    <script src="../js/main.js"></script>
+
+</body>
+
+</html>
